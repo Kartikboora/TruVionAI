@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Truvion AI · Every alert comes with proof</title>
+<meta name="description" content="Truvion AI turns existing cameras into evidence-first AI for exam halls, public spaces and city roads. Every alert comes with court-ready proof.">
+<meta property="og:title" content="Truvion AI · Every alert comes with proof">
+<meta property="og:description" content="Evidence-first AI vision for exam integrity, public safety and smart traffic.">
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/space-grotesk@5/index.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5/index.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/img/logo.svg" alt="">Truvion AI</a>
+    <ul id="menu">
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#evidence">Evidence packs</a></li>
+      <li><a href="#modules">Modules</a></li>
+      <li><a href="#team">Team</a></li>
+    </ul>
+    <a class="btn btn-primary" href="#contact">Request a pilot</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Evidence-first AI vision</p>
+      <h1>Every alert comes with <span>proof.</span></h1>
+      <p class="lead">Truvion AI turns the cameras you already have into a watchful, trustworthy witness for exam halls, public spaces and city roads. It detects what matters, a person confirms, and every event is sealed as evidence.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#contact">Request a pilot →</a>
+        <a class="btn btn-ghost" href="#how">See how it works</a>
+      </div>
+      <p class="hero-note">Working prototype today · Built by students at BITS Pilani Hyderabad and IGDTUW</p>
+    </div>
+
+    <div class="camview reveal" aria-label="Illustration: the AI boxes a candidate looking away and a phone, then seals the evidence" role="img">
+      <svg viewBox="0 0 720 560" xmlns="http://www.w3.org/2000/svg">
+        <rect width="720" height="560" fill="#1F1842"/>
+        <g stroke="#2A2157" stroke-width="2"><path d="M0 112H720M0 224H720M0 336H720M0 448H720M144 0V560M288 0V560M432 0V560M576 0V560"/></g>
+        <rect x="60" y="430" width="600" height="10" rx="5" fill="#3B3170"/>
+        <circle cx="300" cy="210" r="56" fill="#4A3E86"/>
+        <rect x="205" y="278" width="190" height="156" rx="62" fill="#4A3E86"/>
+        <rect x="452" y="344" width="52" height="88" rx="10" fill="#FF8A3D"/>
+        <rect class="pulse" x="228" y="138" width="144" height="144" rx="10" fill="none" stroke="#A69CFF" stroke-width="5"/>
+        <rect class="pulse" x="437" y="328" width="82" height="120" rx="10" fill="none" stroke="#FF8A3D" stroke-width="5"/>
+        <g stroke="#F4F1FF" stroke-width="5" fill="none" stroke-linecap="round"><path d="M28 78V28H78M642 28H692V78M28 482V532H78M642 532H692V482"/></g>
+        <rect class="scan" x="40" y="40" width="640" height="3" fill="#A69CFF" opacity=".55"/>
+        <circle class="pulse" cx="62" cy="62" r="9" fill="#FF5C7A"/>
+      </svg>
+      <span class="tag" style="left:12%;top:8.3%;background:transparent;color:#C9C3E3;font-weight:500">Hall B · Cam 03 · 10:42:17</span>
+      <span class="tag" style="left:31.6%;top:17%;background:#A69CFF">Face · looking away 3.2 s</span>
+      <span class="tag" style="left:60.6%;top:82%;background:#FF8A3D">Phone · 0.94</span>
+      <span class="tag" style="left:8.5%;top:82%;background:#2EC4A0">Evidence sealed</span>
+    </div>
+  </div>
+</header>
+
+<section id="problem">
+  <div class="wrap">
+    <p class="eyebrow reveal">The problem</p>
+    <h2 class="reveal">India’s cameras record everything and catch almost nothing in time.</h2>
+    <p class="lead reveal">No one can watch hundreds of screens. When something goes wrong, footage is searched afterwards, and it rarely holds up as clean proof.</p>
+    <div class="stats">
+      <div class="stat reveal"><b>10 yrs</b><h3>Exam halls</h3><p>Up to 10 years in jail and ₹1 crore fines for paper leaks under the Public Examinations Act, 2024. Halls still rely on human invigilators.</p></div>
+      <div class="stat reveal"><b>Too late</b><h3>Public spaces</h3><p>A knife or gun on CCTV is usually found in the footage after an incident, not while it is happening.</p></div>
+      <div class="stat reveal"><b>168 hrs</b><h3>City roads</h3><p>Lost to rush-hour traffic per Bengaluru commuter in 2025, in the world’s 2nd most congested city.</p></div>
+      <div class="stat reveal"><b>63(4)</b><h3>Evidence</h3><p>Under the Bharatiya Sakshya Adhiniyam, CCTV needs a certificate disclosing its hash value to count in court.</p></div>
+    </div>
+    <p class="src">Sources: Public Examinations (Prevention of Unfair Means) Act, 2024; TomTom Traffic Index 2025; Bharatiya Sakshya Adhiniyam, 2023, Sec 63.</p>
+  </div>
+</section>
+
+<section class="dark" id="how">
+  <div class="wrap">
+    <p class="eyebrow reveal">How it works</p>
+    <h2 class="reveal">One vision engine, many cameras.</h2>
+    <p class="lead reveal">Spotting a phone in an exam and a knife in a mall is the same problem: detect it, verify it, prove it, alert the right person. We built that engine once.</p>
+    <div class="steps">
+      <div class="step reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#A69CFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg></div><span class="pill">1 · Input</span><h3>Any camera</h3><p>Webcams, existing CCTV and traffic cameras over RTSP. No new hardware to start.</p></div>
+      <div class="step reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#A69CFF" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div><span class="pill">2 · Detect</span><h3>Truvion Edge</h3><p>Object detection, face and pose models, and a rule engine with cooldowns to cut false alarms.</p></div>
+      <div class="step reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#A69CFF" stroke-width="2" stroke-linecap="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><span class="pill">3 · Prove</span><h3>Evidence Vault</h3><p>Frame, crop, clip, timestamp and reason for every event, sealed with a hash so it can’t be edited.</p></div>
+      <div class="step reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg></div><span class="pill o">4 · Act</span><h3>Right alert, right person</h3><p>Invigilator dashboard, police control room or traffic command centre. A person always decides.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="products">
+  <div class="wrap">
+    <p class="eyebrow reveal">Products</p>
+    <h2 class="reveal">Three modules, one evidence-grade core.</h2>
+    <div class="tabs" role="tablist" aria-label="Products">
+      <button class="tab" role="tab" aria-selected="true" aria-controls="p-exam" id="t-exam">ExamGuard</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-safe" id="t-safe">SafeZone</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-flow" id="t-flow">FlowSense</button>
+    </div>
+
+    <div class="panel active" id="p-exam" role="tabpanel" aria-labelledby="t-exam">
+      <div>
+        <span class="status">● Working prototype</span>
+        <h3>ExamGuard: fair exams with proof behind every flag</h3>
+        <p style="color:var(--muted)">Real-time monitoring for online and in-hall exams that records clean evidence for every violation, so disputes are settled by facts.</p>
+        <ul>
+          <li>Absent or extra face detection, live on a webcam</li>
+          <li>Head-pose tracking with timed rules (e.g. 3-second look-away)</li>
+          <li>Phone and prohibited-object detection</li>
+          <li>Screenshot, face crop and timestamp per violation, with structured logs</li>
+          <li>Next: session reports, classroom cameras, an invigilator dashboard</li>
+        </ul>
+        <p class="buyers"><b>For</b> universities, coaching institutes, certification bodies and exam boards.</p>
+      </div>
+      <div class="art" role="img" aria-label="Illustration of an exam hall camera view with an alert">
+        <svg viewBox="0 0 520 400" xmlns="http://www.w3.org/2000/svg"><rect width="520" height="400" rx="24" fill="#1F1842"/><rect x="40" y="300" width="440" height="8" rx="4" fill="#3B3170"/><g fill="#4A3E86"><circle cx="120" cy="170" r="34"/><rect x="66" y="212" width="108" height="90" rx="40"/><circle cx="260" cy="170" r="34"/><rect x="206" y="212" width="108" height="90" rx="40"/><circle cx="400" cy="170" r="34"/><rect x="346" y="212" width="108" height="90" rx="40"/></g><rect x="368" y="126" width="64" height="88" rx="8" fill="none" stroke="#A69CFF" stroke-width="4" class="pulse"/><rect x="440" y="246" width="26" height="44" rx="6" fill="#FF8A3D"/><rect x="432" y="238" width="42" height="60" rx="8" fill="none" stroke="#FF8A3D" stroke-width="4" class="pulse"/><rect x="24" y="24" width="220" height="34" rx="10" fill="#2C2360"/><circle cx="44" cy="41" r="7" fill="#FF5C7A"/><rect x="60" y="36" width="160" height="10" rx="5" fill="#C9C3E3" opacity=".6"/><rect x="300" y="340" width="196" height="36" rx="10" fill="#2EC4A0"/><rect x="316" y="353" width="164" height="10" rx="5" fill="#1A1433" opacity=".7"/></svg>
+      </div>
+    </div>
+
+    <div class="panel" id="p-safe" role="tabpanel" aria-labelledby="t-safe">
+      <div>
+        <span class="status plan">● In development</span>
+        <h3>SafeZone: spot a weapon in seconds, not in the footage afterwards</h3>
+        <p style="color:var(--muted)">AI watches every feed for visible threats. A trained operator confirms in one tap before anything reaches police, so false alarms stop at the console.</p>
+        <ul>
+          <li>Guns, knives, machetes and rods</li>
+          <li>Fights, sudden crowd scattering and unattended bags</li>
+          <li>Frame, clip and camera location sent to the operator</li>
+          <li>Verified alerts to the police control room (goal: Dial 112 / ERSS link)</li>
+          <li>Target: alert reaches the operator in under 5 seconds</li>
+        </ul>
+        <p class="buyers"><b>For</b> police, metro and railway stations, malls, campuses and stadiums.</p>
+      </div>
+      <div class="art" role="img" aria-label="Illustration of an alert flow from camera to operator to police">
+        <svg viewBox="0 0 520 400" xmlns="http://www.w3.org/2000/svg"><rect width="520" height="400" rx="24" fill="#1F1842"/><g fill="#2C2360"><rect x="30" y="140" width="130" height="120" rx="18"/><rect x="195" y="140" width="130" height="120" rx="18"/><rect x="360" y="140" width="130" height="120" rx="18"/></g><rect x="58" y="168" width="74" height="48" rx="8" fill="#A69CFF"/><circle cx="95" cy="192" r="12" fill="#1F1842"/><circle cx="260" cy="190" r="26" fill="#FF8A3D"/><path d="M248 190l9 9 16-18" stroke="#1A1433" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M425 164l30 12v20c0 18-14 30-30 36-16-6-30-18-30-36v-20z" fill="#2EC4A0"/><path d="M168 200h20M333 200h20" stroke="#FF8A3D" stroke-width="6" stroke-linecap="round"/><path d="M180 192l10 8-10 8M345 192l10 8-10 8" stroke="#FF8A3D" stroke-width="5" fill="none" stroke-linecap="round"/><g fill="#C9C3E3" opacity=".7"><rect x="48" y="230" width="94" height="10" rx="5"/><rect x="213" y="230" width="94" height="10" rx="5"/><rect x="378" y="230" width="94" height="10" rx="5"/></g></svg>
+      </div>
+    </div>
+
+    <div class="panel" id="p-flow" role="tabpanel" aria-labelledby="t-flow">
+      <div>
+        <span class="status plan">● Planned</span>
+        <h3>FlowSense: cameras that help Gurugram and Bengaluru move</h3>
+        <p style="color:var(--muted)">Plugs into existing traffic cameras to measure congestion, catch violations with proof, and speed up emergency response.</p>
+        <ul>
+          <li>Vehicle counts per lane and junction, with adaptive signal suggestions</li>
+          <li>No helmet, triple riding, wrong-side driving, red-light jumps, illegal parking</li>
+          <li>Plate and clip saved with each violation, so every challan has proof</li>
+          <li>Crash and stalled-vehicle alerts, and green corridors for ambulances</li>
+        </ul>
+        <p class="buyers"><b>For</b> traffic police, municipal corporations and smart-city projects.</p>
+      </div>
+      <div class="art" role="img" aria-label="Illustration of a city junction with cars and a traffic signal">
+        <svg viewBox="0 0 520 400" xmlns="http://www.w3.org/2000/svg"><rect width="520" height="400" rx="24" fill="#F2E8DA"/><rect y="150" width="520" height="100" fill="#3B3170"/><rect x="210" width="100" height="400" fill="#3B3170"/><g fill="#A69CFF"><rect x="20" y="196" width="40" height="7" rx="3"/><rect x="90" y="196" width="40" height="7" rx="3"/><rect x="350" y="196" width="40" height="7" rx="3"/><rect x="430" y="196" width="40" height="7" rx="3"/><rect x="256" y="20" width="7" height="40" rx="3"/><rect x="256" y="90" width="7" height="40" rx="3"/><rect x="256" y="270" width="7" height="40" rx="3"/><rect x="256" y="340" width="7" height="40" rx="3"/></g><g fill="#FFF8EF"><rect x="216" y="122" width="14" height="22"/><rect x="238" y="122" width="14" height="22"/><rect x="260" y="122" width="14" height="22"/><rect x="282" y="122" width="14" height="22"/></g><rect x="40" y="162" width="66" height="30" rx="8" fill="#FF8A3D"/><rect x="120" y="162" width="52" height="30" rx="8" fill="#A69CFF"/><rect x="370" y="210" width="66" height="30" rx="8" fill="#2EC4A0"/><rect x="226" y="280" width="30" height="56" rx="8" fill="#FFF8EF"/><rect x="330" y="80" width="30" height="64" rx="8" fill="#1A1433"/><circle cx="345" cy="96" r="8" fill="#FF5C7A" class="pulse"/><circle cx="345" cy="114" r="8" fill="#4A3E86"/><circle cx="345" cy="132" r="8" fill="#4A3E86"/><rect x="364" y="204" width="78" height="42" rx="10" fill="none" stroke="#FF8A3D" stroke-width="4" class="pulse"/></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="evidence">
+  <div class="wrap">
+    <p class="eyebrow reveal">Our edge</p>
+    <h2 class="reveal">Court-ready evidence packs, in one click.</h2>
+    <div class="evid">
+      <div class="doc reveal" role="img" aria-label="Example of an evidence pack">
+        <div class="hd"><h3>Evidence pack</h3><span class="pill m">Sealed</span></div>
+        <div class="kv"><span>Incident</span><span>INC-0421 · Hall B</span></div>
+        <div class="kv"><span>Clip</span><span>hallB_cam03_104217.mp4</span></div>
+        <div class="kv"><span>SHA-256</span><span>3f9a 8c1e … 7b02 c21d</span></div>
+        <div class="kv"><span>Custody log</span><span>3 entries, each hash-chained</span></div>
+        <div class="kv"><span>Certificate</span><span>Sec 63(4), Part A pre-filled</span></div>
+        <small>Illustrative example</small>
+      </div>
+      <div class="reveal">
+        <p class="lead" style="margin-top:0">Under Sec 63(4) of the Bharatiya Sakshya Adhiniyam, 2023, CCTV used in court needs a certificate in a set format that discloses the file’s hash value. Truvion AI builds that pack for every incident.</p>
+        <div class="elist">
+          <div class="eitem"><span class="n">1</span><div><h3>Seal at the source</h3><p>Clip, frame and metadata are hashed the moment the event fires.</p></div></div>
+          <div class="eitem"><span class="n">2</span><div><h3>Log every hand-off</h3><p>Each view, export and share joins a hash chain, so tampering shows.</p></div></div>
+          <div class="eitem"><span class="n">3</span><div><h3>Pack for court</h3><p>Clip, hash, custody log and a pre-filled certificate, ready to sign.</p></div></div>
+        </div>
+        <p class="callout"><b>Built to work with e-Sakshya.</b> Police already record evidence by hand in the Home Ministry’s e-Sakshya app. Our goal is to send CCTV evidence packs into it, so camera proof joins the same case file.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cream" id="modules">
+  <div class="wrap">
+    <p class="eyebrow reveal">Modules</p>
+    <h2 class="reveal">24 modules on one engine.</h2>
+    <p class="lead reveal">Each new market is a new trained model and a new alert destination on the same core. We build them in the order our pilot customers ask for.</p>
+    <div class="filters" role="group" aria-label="Filter modules">
+      <button class="filter on" data-f="all">All</button>
+      <button class="filter" data-f="core">Core</button>
+      <button class="filter" data-f="exams">Exams and hiring</button>
+      <button class="filter" data-f="safety">Public safety</button>
+      <button class="filter" data-f="mobility">Mobility</button>
+      <button class="filter" data-f="civic">Civic and nature</button>
+      <button class="filter" data-f="business">Business and care</button>
+    </div>
+    <div class="grid-mod" id="mods"></div>
+  </div>
+</section>
+
+<section id="compare">
+  <div class="wrap">
+    <p class="eyebrow reveal">Why Truvion AI</p>
+    <h2 class="reveal">Others raise suspicion. We deliver proof.</h2>
+    <div class="tablewrap reveal">
+      <table>
+        <thead><tr><th>Capability</th><th>Human invigilators / guards</th><th>Online proctoring tools</th><th>City video-analytics platforms</th><th>Weapon-only detectors</th><th class="us">Truvion AI</th></tr></thead>
+        <tbody>
+          <tr><td>Covers exams</td><td>Halls only</td><td>Online only</td><td>Not a focus</td><td>No</td><td class="us">Online and halls</td></tr>
+          <tr><td>Weapons and threats</td><td>If someone notices</td><td>No</td><td>Some</td><td>Core focus</td><td class="us">Yes, a module</td></tr>
+          <tr><td>Traffic</td><td>No</td><td>No</td><td>Often</td><td>No</td><td class="us">Yes, a module</td></tr>
+          <tr><td>Proof per alert</td><td>Written report</td><td>Recording</td><td>Varies</td><td>Clip</td><td class="us">Sealed record + court pack</td></tr>
+          <tr><td>Human check before action</td><td>Is human</td><td>Reviewer</td><td>Operator</td><td>Varies</td><td class="us">Built in</td></tr>
+          <tr><td>Cost to scale</td><td>High: staff</td><td>Per candidate</td><td>Large projects</td><td>Per site</td><td class="us">Edge box on existing cameras</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="src">Columns describe each category in general, from public product descriptions; individual products vary.</p>
+  </div>
+</section>
+
+<section class="dark" id="trust">
+  <div class="wrap">
+    <p class="eyebrow reveal">Responsible by design</p>
+    <h2 class="reveal">Powerful, and careful with people.</h2>
+    <div class="cards3">
+      <div class="pcard reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#A69CFF" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></div><h3>Human in the loop</h3><p>AI flags, a person decides. No student is penalised and no unit is dispatched on a model’s guess alone.</p></div>
+      <div class="pcard reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#A69CFF" stroke-width="2" stroke-linecap="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><path d="M4 4l16 16"/></svg></div><h3>No face recognition</h3><p>We search by clothing, vehicle or behaviour, not identity. Faces are blurred in stored footage unless an event unlocks them.</p></div>
+      <div class="pcard reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#A69CFF" stroke-width="2" stroke-linecap="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><h3>Built for the DPDP Act</h3><p>Notice, purpose limits and retention rules for video of people, from day one.</p></div>
+      <div class="pcard reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#A69CFF" stroke-width="2" stroke-linecap="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Edge-first</h3><p>Runs on a small box beside existing cameras. Only alerts leave the site, and it keeps working on weak internet.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="roadmap">
+  <div class="wrap">
+    <p class="eyebrow reveal">Roadmap</p>
+    <h2 class="reveal">From prototype to city pilot in 18 months.</h2>
+    <div class="timeline">
+      <div class="ms now reveal"><p class="when">Now</p><h3>Working prototype</h3><p>ExamGuard detects faces, head pose and phones, and logs evidence.</p></div>
+      <div class="ms reveal"><p class="when">Months 0–6</p><h3>Company and pilots</h3><p>Incorporate, then ExamGuard pilots with colleges and coaching centres.</p></div>
+      <div class="ms reveal"><p class="when">Months 6–12</p><h3>SafeZone pilot</h3><p>Weapon detection on a campus or mall network with an operator console.</p></div>
+      <div class="ms reveal"><p class="when">Months 12–18</p><h3>City pilot</h3><p>FlowSense on traffic junctions with a police or traffic department partner.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cream" id="team">
+  <div class="wrap">
+    <p class="eyebrow reveal">Team</p>
+    <h2 class="reveal">Builders who have already shipped together.</h2>
+    <div class="team">
+      <div class="person reveal"><div class="avatar" style="background:#FF8A3D">KB</div><span class="pill o">Founder &amp; CEO</span><h3>Kartik Boora</h3><ul><li>B.E. Computer Science, BITS Pilani Hyderabad</li><li>Leads product, pilots and partnerships</li><li>Co-built ScamLens Bharat and CopyPasteVault</li></ul></div>
+      <div class="person reveal"><div class="avatar" style="background:#A69CFF">MS</div><span class="pill">Co-founder · AI lead</span><h3>Mehak Sharma</h3><ul><li>B.Tech IT, IGDTUW</li><li>Research co-authored with an IIRS/ISRO scientist</li><li>Built the ExamGuard prototype</li></ul></div>
+      <div class="person reveal"><div class="avatar" style="background:#2EC4A0">AY</div><span class="pill">Advisor</span><h3>Anuj Kumar Yadav</h3><ul><li>Siemens Energy</li><li>Digitalisation and AI/ML expert</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="contact">
+  <div class="wrap contact">
+    <div class="reveal">
+      <p class="eyebrow">Contact</p>
+      <h2>Run a pilot with us.</h2>
+      <p class="lead">We are looking for colleges, exam bodies, campuses and city partners for our first pilots. Tell us what you want to watch, and we will show you what proof looks like.</p>
+      <div class="info">
+        <a href="mailto:kartikboora4@gmail.com"><span class="pill o">Email</span>kartikboora4@gmail.com</a>
+        <a href="tel:+918570897857"><span class="pill">Phone</span>+91 85708 97857</a>
+      </div>
+    </div>
+    <form class="reveal" id="contactForm" novalidate>
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Organisation<input name="org" autocomplete="organization"></label>
+      <label>Interested in
+        <select name="topic">
+          <option>ExamGuard (exams)</option>
+          <option>SafeZone (public safety)</option>
+          <option>FlowSense (traffic)</option>
+          <option>Another module</option>
+          <option>Partnership or investment</option>
+        </select>
+      </label>
+      <label>Message<textarea name="msg" required></textarea></label>
+      <button class="btn btn-primary" type="submit">Send via email →</button>
+      <p class="formnote">This opens your email app with the message filled in. Nothing is stored on this site.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top" style="font-size:17px"><img src="assets/img/logo.svg" alt="" style="width:26px;height:26px">Truvion AI</a>
+    <p>Proof, not suspicion. · © <span id="yr">2026</span> Truvion AI</p>
+    <p><a href="#how">How it works</a> · <a href="#products">Products</a> · <a href="#contact">Contact</a></p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
